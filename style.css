@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #FFF9F2;
+    color: #292522;
+    padding: 30px;
+}
+
+.Header {
+    background-color: #E87532;
+    color: white;
+    padding: 35px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.Header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.Header .description {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.go-or-in {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.go-or-in label {
+    font-weight: 600;
+}
+
+.Tools {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+#search {
+    flex: 1;
+    min-width: 200px;
+}
+
+input,
+select {
+    padding: 12px 15px;
+    border: 1px solid #E8DDD2;
+    border-radius: 9px;
+    background-color: #FFFCF8;
+    color: #292522;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #E87532;
+    box-shadow: 0 0 0 3px rgba(232, 117, 50, 0.12);
+}
+
+.filter,
+.sort {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.filter label,
+.sort label {
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.cart button {
+    background-color: #E87532;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cart button:hover {
+    background-color: #C95C21;
+    transform: translateY(-2px);
+}
+
+#cart-count {
+    font-weight: 800;
+}
+
+
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    .Header {
+        padding: 25px 15px;
+    }
+
+    .Header h1 {
+        font-size: 28px;
+    }
+
+    .Tools {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #search {
+        width: 100%;
+    }
+
+    .filter,
+    .sort,
+    .go-or-in {
+        flex-wrap: wrap;
+    }
+
+    .filter select,
+    .sort select {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .cart button {
+        width: 100%;
+    }
+}
