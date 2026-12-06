@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yo Resto! - menu</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class= "Header">
+        <header>
+            <h1>Yo Resto!</h1>
+            <p class="description">Yo Resto! is a restaurant that consist of a variety of delicious dishes.</p>
+        </header>
+    </div>
+            <form class="tools" role="search">
+                <div class="field">
+                    <label for="dining-option">Dining option</label>
+                    <select id="dining-option">
+                    <option value="dine-in">Dine in</option>
+                    <option value="takeout">Takeout</option>
+                    </select>
+                </div>
+            
+                <div class="Bar">
+                    <label for="search">Search:</label>
+                    <input type="text" id="search" placeholder="Search for dishes..." aria-label="Search for dishes">
+                    <div class="filter">
+                        <label for="filter">Filter by category:</label>
+                        <select id="filter" aria-label="Filter by category">
+                            <option value="">All</option>
+                            <option value="appetizers">Appetizers</option>
+                            <option value="main-courses">Main Courses</option>
+                            <option value="desserts">Desserts</option>
+                            <option value="beverages">Beverages</option>
+                        </select>
+                    </div>
+
+                <div class="sort">
+                    <label for="sort">Sort by:</label>
+                    <select id="sort" aria-label="Sort by">
+                        <option value="">Default</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="name-asc">Name: A to Z</option>
+                        <option value="name-desc">Name: Z to A</option>
+                    </select>
+                </div>
+
+                <div class="cart">
+                    <button id="cart-button" aria-label="View cart">Cart (<span id="cart-count">0</span>)</button>
+                </div>
+
+    </div>
+</body>
+</html>
